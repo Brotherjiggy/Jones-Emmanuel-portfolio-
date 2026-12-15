@@ -37,7 +37,7 @@
       --container: 1180px;
     }
 
-    * {
+    * {77
       margin: 0;
       padding: 0;
       box-sizing: border-box;
@@ -47,7 +47,6 @@
       scroll-behavior: smooth;
       scroll-padding-top: 90px;
     }
-
     body {
       background: var(--bg);
       color: var(--text);
@@ -664,6 +663,274 @@
       color: var(--muted);
       font: .76rem/1.7 var(--font-body);
     }
+ 
+/* =========================
+   PROJECT CONCEPT PREVIEWS
+========================= */
+
+.concept-visual {
+  padding: 46px 16px 16px;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.concept-medics,
+.hotel-preview,
+.logistics-preview {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  overflow: hidden;
+}
+
+/* JOE'S MEDICS */
+
+.medics-visual {
+  background: linear-gradient(135deg, #e9f4ed, #b7d9c5);
+}
+
+.concept-medics {
+  background: #f5faf6;
+  color: #163c2c;
+  padding: 17px;
+}
+
+.medics-nav,
+.logistics-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.medics-nav strong {
+  font-size: clamp(13px, 2vw, 20px);
+  letter-spacing: -.06em;
+}
+
+.medics-nav strong span {
+  color: #26915b;
+}
+
+.medics-nav small,
+.logistics-nav small {
+  font-size: 7px;
+  letter-spacing: .1em;
+}
+
+.medics-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 35px;
+}
+
+.medics-label {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .15em;
+  color: #278653;
+}
+
+.medics-content h3 {
+  margin-top: 9px;
+  font-size: clamp(25px, 4vw, 43px);
+  line-height: .98;
+  letter-spacing: -.07em;
+}
+
+.medics-content p {
+  margin-top: 12px;
+  font-size: 10px;
+  color: #60766a;
+}
+
+.medics-button {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 12px;
+  background: #176e42;
+  color: white;
+  font-size: 8px;
+  letter-spacing: .08em;
+}
+
+.medics-symbol {
+  position: absolute;
+  right: 10px;
+  bottom: -35px;
+  font-size: 170px;
+  line-height: 1;
+  color: rgba(38,145,91,.10);
+}
+
+/* HOTEL TEMPLATE */
+
+.hotel-visual {
+  background: linear-gradient(135deg, #33302a, #9a8060);
+}
+
+.hotel-preview {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  color: #fff;
+  background:
+    linear-gradient(rgba(20,18,15,.30), rgba(20,18,15,.72)),
+    linear-gradient(120deg, #88745b, #373a32 65%, #b5a080);
+}
+
+.hotel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9px;
+  letter-spacing: .14em;
+}
+
+.hotel-top span {
+  font-size: 8px;
+}
+
+.hotel-center {
+  text-align: center;
+  margin: auto 0;
+}
+
+.hotel-center > span {
+  font-size: 8px;
+  letter-spacing: .2em;
+}
+
+.hotel-center h3 {
+  margin-top: 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(25px, 4vw, 43px);
+  line-height: 1.05;
+  font-weight: 400;
+}
+
+.hotel-center p {
+  margin-top: 12px;
+  font-size: 9px;
+  color: #e0d8c9;
+}
+
+.hotel-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 15px;
+  border: 1px solid rgba(255,255,255,.7);
+  font-size: 8px;
+  letter-spacing: .12em;
+}
+
+.hotel-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 7px;
+  letter-spacing: .08em;
+  border-top: 1px solid rgba(255,255,255,.35);
+  padding-top: 12px;
+}
+
+/* LOGISTICS TEMPLATE */
+
+.logistics-visual {
+  background: linear-gradient(135deg, #172a40, #42617e);
+}
+
+.logistics-preview {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 17px;
+  background: #f4f7fa;
+  color: #152a42;
+}
+
+.logistics-nav strong {
+  font-size: 19px;
+  letter-spacing: -.07em;
+}
+
+.logistics-nav strong span {
+  color: #3489d1;
+}
+
+.logistics-content {
+  margin-top: 23px;
+}
+
+.logistics-content > span {
+  color: #3988c5;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.logistics-content h3 {
+  margin-top: 9px;
+  font-size: clamp(24px, 4vw, 40px);
+  line-height: 1;
+  letter-spacing: -.07em;
+}
+
+.logistics-content p {
+  max-width: 270px;
+  margin-top: 9px;
+  color: #6c7885;
+  font-size: 9px;
+}
+
+.tracking-box {
+  margin-top: 14px;
+  padding: 10px;
+  background: white;
+  border: 1px solid #dce3ea;
+  box-shadow: 0 5px 15px rgba(0,0,0,.04);
+}
+
+.tracking-box span {
+  display: block;
+  color: #748294;
+  font-size: 7px;
+  letter-spacing: .12em;
+}
+
+.tracking-box strong {
+  display: block;
+  margin-top: 7px;
+  font-size: 10px;
+}
+
+.logistics-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  padding-top: 11px;
+  border-top: 1px solid #dce3ea;
+  color: #547087;
+  font-size: 7px;
+  letter-spacing: .06em;
+}
+
+/* Keep project concepts attractive on mobile */
+
+@media (max-width: 650px) {
+  .concept-visual {
+    aspect-ratio: 1.18;
+    padding: 42px 10px 10px;
+  }
+
+  .concept-medics,
+  .hotel-preview,
+  .logistics-preview {
+    min-height: 200px;
+  }
+}
 
     /* =========================
        ABOUT
@@ -1205,212 +1472,283 @@
               digital reality<span class="gold">.</span>
             </h2>
           </div>
-
-          <p>
-            A closer look at selected work across digital commerce,
-            social impact and emerging technology.
+          
+            <p>
+  A selection of digital experiences spanning commerce,
+  health and wellness, hospitality, social impact
+  and modern business solutions.
+          
           </p>
         </div>
 
-        <div class="project-grid">
+        
+<div class="project-grid">
 
-          <!-- PROJECT 1 -->
+  <!-- PROJECT 001: AREA BOYZ -->
 
-          <article class="project-card reveal">
+  <article class="project-card reveal">
+    <div class="project-visual live-project">
+      <span class="project-number">PROJECT / 001</span>
+      <span class="project-type">E-COMMERCE</span>
 
-            <div class="project-visual live-project">
-              <span class="project-number">PROJECT / 001</span>
-              <span class="project-type">E-COMMERCE</span>
+      <div class="preview-shell">
+        <div class="preview-topbar">
+          <span></span><span></span><span></span>
+          <small>areaboyz.enterprises</small>
+        </div>
+        <iframe
+          src="https://areaboyz.enterprises/"
+          title="Area Boyz Enterprise preview"
+          loading="lazy"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+        ></iframe>
+        <a class="preview-open"
+           href="https://areaboyz.enterprises/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open live website ↗
+        </a>
+      </div>
+    </div>
 
-              <div class="preview-shell">
-                <div class="preview-topbar">
-                  <span></span><span></span><span></span>
-                  <small>areaboyz.enterprises</small>
-                </div>
+    <div class="project-meta">
+      <div>
+        <h3>Area Boyz Enterprise</h3>
+        <p>Fashion commerce and digital brand experience.</p>
+      </div>
+      <a class="project-arrow"
+         href="https://areaboyz.enterprises/"
+         target="_blank"
+         rel="noopener noreferrer">↗</a>
+    </div>
 
-                <iframe
-                  src="https://areaboyz.enterprises/"
-                  title="Live website preview: Area Boyz Enterprise"
-                  loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-                ></iframe>
+    <p class="project-description">
+      A digital storefront built around a distinctive
+      streetwear identity, product discovery and
+      a streamlined shopping experience.
+    </p>
 
-                <a
-                  class="preview-open"
-                  href="https://areaboyz.enterprises/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open live website ↗
-                </a>
-              </div>
-            </div>
+    <div class="project-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>E-commerce</span>
+    </div>
+  </article>
 
-            <div class="project-meta">
-              <div>
-                <h3>Area Boyz Enterprise</h3>
-                <p>Fashion commerce and digital brand experience.</p>
-              </div>
 
-              <a
-                class="project-arrow"
-                href="https://areaboyz.enterprises/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit Area Boyz Enterprise"
-              >↗</a>
-            </div>
+  <!-- PROJECT 002: GLOBAL VISION AID -->
 
-            <p class="project-description">
-              A storefront experience built around a distinct
-              streetwear identity, clear product discovery and
-              a direct path from browsing to shopping.
-            </p>
+  <article class="project-card reveal">
+    <div class="project-visual live-project">
+      <span class="project-number">PROJECT / 002</span>
+      <span class="project-type">SOCIAL IMPACT</span>
 
-            <div class="project-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>E-commerce</span>
-            </div>
+      <div class="preview-shell">
+        <div class="preview-topbar">
+          <span></span><span></span><span></span>
+          <small>global vision aid</small>
+        </div>
+        <iframe
+          src="https://brotherjiggy.github.io/World_Vision.Intl/"
+          title="Global Vision Aid preview"
+          loading="lazy"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+        ></iframe>
+        <a class="preview-open"
+           href="https://brotherjiggy.github.io/World_Vision.Intl/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open live website ↗
+        </a>
+      </div>
+    </div>
 
-          </article>
+    <div class="project-meta">
+      <div>
+        <h3>Global Vision Aid</h3>
+        <p>Charity website and cause-driven storytelling.</p>
+      </div>
+      <a class="project-arrow"
+         href="https://brotherjiggy.github.io/World_Vision.Intl/"
+         target="_blank"
+         rel="noopener noreferrer">↗</a>
+    </div>
 
-          <!-- PROJECT 2 -->
+    <p class="project-description">
+      A purpose-led digital experience designed to
+      communicate a mission, showcase initiatives
+      and encourage meaningful engagement.
+    </p>
 
-          <article class="project-card reveal">
+    <div class="project-tags">
+      <span>Web Design</span>
+      <span>JavaScript</span>
+      <span>Responsive UI</span>
+    </div>
+  </article>
 
-            <div class="project-visual live-project">
-              <span class="project-number">PROJECT / 002</span>
-              <span class="project-type">SOCIAL IMPACT</span>
 
-              <div class="preview-shell">
-                <div class="preview-topbar">
-                  <span></span><span></span><span></span>
-                  <small>brotherjiggy.github.io</small>
-                </div>
+  <!-- PROJECT 003: JOLS MEDIXS -->
 
-                <iframe
-                  src="https://brotherjiggy.github.io/World_Vision.Intl/"
-                  title="Live website preview: Global Vision Aid"
-                  loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-                ></iframe>
+  
+  <article class="project-card reveal">
+    <div class="project-visual live-project">
+      <span class="project-number">PROJECT / 003</span>
+      <span class="project-type">HEALTH & WELLNESS</span>
 
-                <a
-                  class="preview-open"
-                  href="https://brotherjiggy.github.io/World_Vision.Intl/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open live website ↗
-                </a>
-              </div>
-            </div>
+      <div class="preview-shell">
+        <div class="preview-topbar">
+          <span></span><span></span><span></span>
+          <small>jolsmedix</small>
+        </div>
+        <iframe
+          src="https://jolsmedix.com/"
+          title="JOLS MEDIX preview"
+          loading="lazy"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+        ></iframe>
+        <a class="preview-open"
+           href="https://jolsmedix.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open live website ↗
+        </a>
+      </div>
+    </div>
 
-            <div class="project-meta">
-              <div>
-                <h3>Global Vision Aid</h3>
-                <p>Charity website and cause-driven storytelling.</p>
-              </div>
+    <div class="project-meta">
+      <div>
+        <h3>Jols medix</h3>
+        <p>Health and Wellness</p>
+      </div>
+      <a class="project-arrow"
+         href="https://jolsmedix.com/"
+         target="_blank"
+         rel="noopener noreferrer">↗</a>
+    </div>
 
-              <a
-                class="project-arrow"
-                href="https://brotherjiggy.github.io/World_Vision.Intl/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit Global Vision Aid"
-              >↗</a>
-            </div>
+    <p class="project-description">
+      A health-focused digital experience designed to
+      make wellness information accessible, encourage
+      health awareness and promote informed living.
+    </p>
 
-            <p class="project-description">
-              A purpose-led web experience designed to communicate
-              a mission clearly, make information easier to explore
-              and encourage meaningful engagement.
-            </p>
+    <div class="project-tags">
+      <span>Health Awareness</span>
+      <span>Wellness</span>
+      <span>Web Development</span>
+      <span>Responsive Design</span>
+    </div>
+  </article>
 
-            <div class="project-tags">
-              <span>Web Design</span>
-              <span>JavaScript</span>
-              <span>Responsive UI</span>
-            </div>
 
-          </article>
+  <!-- PROJECT 004: HOTEL TEMPLATE -->
 
-          <!-- PROJECT 3 -->
+  <article class="project-card reveal">
+    <div class="project-visual concept-visual hotel-visual">
+      <span class="project-number">CONCEPT / 004</span>
+      <span class="project-type">HOSPITALITY</span>
 
-          <article class="project-card reveal">
-
-            <div class="project-visual live-project">
-              <span class="project-number">PROJECT / 003</span>
-              <span class="project-type">AI / FINTECH</span>
-
-              <div class="preview-shell">
-                <div class="preview-topbar">
-                  <span></span><span></span><span></span>
-                  <small>upupway-ai.onrender.com</small>
-                </div>
-
-                <iframe
-                  src="https://upupway-ai.onrender.com/"
-                  title="Live website preview: UpUpway AI"
-                  loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-                ></iframe>
-
-                <a
-                  class="preview-open"
-                  href="https://upupway-ai.onrender.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open live project ↗
-                </a>
-              </div>
-            </div>
-
-            <div class="project-meta">
-              <div>
-                <h3>UpUpway AI</h3>
-                <p>AI-assisted cryptocurrency paper-trading project.</p>
-              </div>
-
-              <a
-                class="project-arrow"
-                href="https://upupway-ai.onrender.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit UpUpway AI"
-              >↗</a>
-            </div>
-
-            <p class="project-description">
-              An experimental market-intelligence project exploring
-              data-driven analysis and simulated trading workflows.
-              The live service may take a moment to wake.
-            </p>
-
-            <div class="project-tags">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>APIs</span>
-              <span>AI-assisted analysis</span>
-            </div>
-
-          </article>
-
+      <div class="hotel-preview">
+        <div class="hotel-top">
+          <strong>THE MERIDIAN</strong>
+          <span>MENU ☰</span>
         </div>
 
-        <p class="projects-note">
-          Live previews depend on each project's hosting and security
-          settings. If a site does not display inside its frame, use
-          its “Open live website” link.
-        </p>
+        <div class="hotel-center">
+          <span>AN EXCEPTIONAL STAY</span>
+          <h3>Escape into<br>something beautiful.</h3>
+          <p>Luxury stays. Thoughtful experiences.</p>
+          <div class="hotel-button">DISCOVER OUR ROOMS</div>
+        </div>
 
+        <div class="hotel-bottom">
+          <span>ROOMS & SUITES</span>
+          <span>DINING</span>
+          <span>RESERVATIONS</span>
+        </div>
       </div>
+    </div>
+
+    <div class="project-meta">
+      <div>
+        <h3>The Meridian Hotel</h3>
+        <p>Premium hotel and hospitality website concept.</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">↗</span>
+    </div>
+
+    <p class="project-description">
+      A premium hospitality template featuring an
+      elegant hotel presentation, room discovery,
+      reservation-focused navigation and guest information.
+    </p>
+
+    <div class="project-tags">
+      <span>Hospitality</span>
+      <span>Hotel Design</span>
+      <span>Booking UI</span>
+      <span>Responsive Design</span>
+    </div>
+  </article>
+
+
+  <!-- PROJECT 005: LOGISTICS TEMPLATE -->
+
+  <article class="project-card reveal">
+    <div class="project-visual concept-visual logistics-visual">
+      <span class="project-number">CONCEPT / 005</span>
+      <span class="project-type">LOGISTICS</span>
+
+      <div class="logistics-preview">
+        <div class="logistics-nav">
+          <strong>ROUTE<span>WAY.</span></strong>
+          <small>SHIPMENT SOLUTIONS</small>
+        </div>
+
+        <div class="logistics-content">
+          <span>MOVE WITH CONFIDENCE</span>
+          <h3>Your shipment.<br>Our responsibility.</h3>
+          <p>Reliable delivery visibility from dispatch to destination.</p>
+          <div class="tracking-box">
+            <span>TRACK YOUR SHIPMENT</span>
+            <strong>Enter tracking number →</strong>
+          </div>
+        </div>
+
+        <div class="logistics-status">
+          <span>DISPATCH</span>
+          <span>IN TRANSIT</span>
+          <span>DELIVERED</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-meta">
+      <div>
+        <h3>Routeway Logistics</h3>
+        <p>Shipment tracking and logistics website concept.</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">↗</span>
+    </div>
+
+    <p class="project-description">
+      A logistics website concept built around shipment
+      visibility, tracking access, delivery updates
+      and a professional customer experience.
+    </p>
+
+    <div class="project-tags">
+      <span>Logistics</span>
+      <span>Tracking UI</span>
+      <span>Dashboard Design</span>
+      <span>Responsive Design</span>
+    </div>
+  </article>
+
+</div>
+
     </section>
 
     <!-- ABOUT -->
