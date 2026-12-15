@@ -34,8 +34,6 @@
       --container: 1180px;
     }
 
-    /* RESET */
-
     * {
       margin: 0;
       padding: 0;
@@ -115,10 +113,6 @@
       mix-blend-mode: screen;
     }
 
-    .header {
-      z-index: 100;
-    }
-
     .gold {
       color: var(--gold);
     }
@@ -178,15 +172,29 @@
       gap: 25px;
     }
 
+    /* NEW FIGURE LOGO */
+
     .logo {
-      font-size: 1.1rem;
-      font-weight: 800;
-      letter-spacing: -.07em;
-      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 48px;
+      height: 58px;
+      transition: opacity .3s, transform .3s;
     }
 
-    .logo span {
-      color: var(--gold);
+    .logo:hover {
+      opacity: .8;
+      transform: translateY(-2px);
+    }
+
+    .logo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
     }
 
     .nav-links {
@@ -634,12 +642,6 @@
       max-width: 58ch;
       color: #aaa69e;
       font: .82rem/1.75 var(--font-body);
-    }
-
-    .projects-note {
-      margin-top: 34px;
-      color: var(--muted);
-      font: .76rem/1.7 var(--font-body);
     }
 
     /* PROJECT CONCEPT PREVIEWS */
@@ -1122,6 +1124,11 @@
       .section { padding: 85px 0; }
       .nav { min-height: 72px; }
 
+      .logo {
+        width: 38px;
+        height: 48px;
+      }
+
       .site-watermark {
         width: 95vw;
         height: 75vh;
@@ -1332,8 +1339,13 @@
   <header class="header">
     <nav class="nav container" aria-label="Main navigation">
 
+      <!-- FIGURE LOGO REPLACES JONES.E -->
       <a href="#home" class="logo" aria-label="Jones Emmanuel home">
-        JONES<span>.</span>E
+        <img
+          src="./images/jones-figure-logo.png"
+          alt="Jones Emmanuel logo"
+          onerror="this.style.display='none'; console.error('Logo not found. Check images/jones-figure-logo.png');"
+        >
       </a>
 
       <button
