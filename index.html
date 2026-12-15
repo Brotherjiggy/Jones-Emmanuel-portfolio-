@@ -94,6 +94,49 @@
       margin-inline: auto;
     }
 
+/* =========================
+   FIXED PERSONAL PORTRAIT
+========================= */
+
+.site-watermark {
+  position: fixed;
+  z-index: 1;
+  width: clamp(300px, 48vw, 680px);
+  height: 90vh;
+  object-fit: contain;
+  object-position: center;
+  right: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.075;
+  pointer-events: none;
+  user-select: none;
+  mix-blend-mode: screen;
+  filter: grayscale(100%);
+}
+
+/* Keep website content above the portrait */
+
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+.header {
+  z-index: 100;
+}
+
+/* Mobile portrait adjustment */
+
+@media (max-width: 650px) {
+  .site-watermark {
+    width: 95vw;
+    height: 75vh;
+    right: -15%;
+    opacity: 0.055;
+  }
+}
+
     .gold {
       color: var(--gold);
     }
@@ -1040,6 +1083,13 @@
 </head>
 
 <body>
+
+<img
+  src="images/jones-portrait.png"
+  alt=""
+  class="site-watermark"
+  aria-hidden="true"
+>
 
   <a class="skip-link" href="#main-content">Skip to content</a>
 
